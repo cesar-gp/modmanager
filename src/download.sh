@@ -54,7 +54,7 @@ fi
 if [ -d "${DESTINATION_FOLDER}" ] || [ -f "${DESTINATION_FOLDER}" ]; then
 	echo "Ya existe la carpeta o archivo '${DESTINATION_FOLDER}'."
 
-	if ! ask "n" "¿Estás seguro de que quieres continuar?"; then
+	if ! ask "¿Estás seguro de que quieres continuar?" "n"; then
 		echo "Operación cancelada por el usuario."
 		exit 3
 	fi
