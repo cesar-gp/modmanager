@@ -30,3 +30,7 @@ The script can be used with a compulsory argument and an optional one:
 
 1.	`folder`: (compulsory) name of the output folder. If it doesn't exist, it will be created.
 2.	`environment`: (optional) `client` for client, `server` for server. Any other value, including none, downloads both environments on the same folder.
+
+## Dependencies
+
+- [`ask`](https://github.com/cesar-gp/ask): asks a yes/no question to the user.
